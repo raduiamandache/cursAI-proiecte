@@ -1,0 +1,74 @@
+=== PROIECT FINAL OOP - SISTEM VANZARI ONLINE ===
+
+=== INCARCARE PRODUSE INITIALE ===
+Produs adaugat: Laptop | 3500.00 lei
+Eroare la adaugarea produsului: could not convert string to float: '100ab'
+Produs adaugat: Mouse | 75.00 lei
+Produs adaugat: Tastatura | 180.00 lei
+Produs adaugat: Monitor | 900.00 lei
+Produs adaugat: Casti | 200.00 lei
+
+=== INREGISTRARE UTILIZATORI ===
+Inregistrare reusita: Ana Popescu
+Inregistrare reusita: Radu Test
+Inregistrare reusita: Ioana Matei
+Eroare la inregistrare: Adresa de e-mail nu este valida.
+
+=== AUTENTIFICARE ===
+Ana Popescu - login: True
+Radu Test - login: True
+Ioana Matei - login: True
+Alex Johnson - login: True
+Maria Ionescu - login: True
+Parola gresita pentru Ana: False
+Login corect pentru Ana: True
+
+=== CUMPARATURI SI CONTURI ===
+Achizitie: Ana Popescu a cumparat 3 x Laptop
+Achizitie: Ana Popescu a cumparat 2 x Mouse
+Achizitie: Radu Test a cumparat 1 x Monitor
+Achizitie: Radu Test a cumparat 1 x Tastatura
+Achizitie: Ioana Matei a cumparat 1 x Casti
+Achizitie: Ioana Matei a cumparat 1 x Mouse
+Achizitia nu a reusit: Stoc insuficient pentru Casti.
+Contul utilizatorului: Utilizator: Ana Popescu | email: ana@exemplu.ro | telefon: 0700000001 | bucati: 5 | cheltuit: 10650.00 lei | reducere: 10%
+  - Laptop: 3 bucati
+  - Mouse: 2 bucati
+  Reducere teoretica: 1065.00 lei
+  Total dupa reducere: 9585.00 lei
+Contul utilizatorului: Utilizator: Ioana Matei | email: ioana@exemplu.ro | telefon: 0700000003 | bucati: 2 | cheltuit: 275.00 lei
+  - Casti: 1 bucati
+  - Mouse: 1 bucati
+Contul utilizatorului: Utilizator: Radu Test | email: radu@exemplu.ro | telefon: 0700000002 | bucati: 2 | cheltuit: 1080.00 lei | reducere: 5%
+  - Monitor: 1 bucati
+  - Tastatura: 1 bucati
+  Reducere teoretica: 54.00 lei
+  Total dupa reducere: 1026.00 lei
+
+=== PONTAJ ANGAJATI ===
+Alex Johnson - 8.0 ore
+Maria Ionescu - 10.0 ore
+Cele mai multe ore: Maria Ionescu - 10.0
+Bonus acordat (50% din salariu): 2000.00 lei
+Salariu de baza (neschimbat): 4000.00 lei
+Total de plata, cu bonus: 6000.00 lei
+
+=== ADAUGARE PRODUSE SI VALIDARE ===
+Produs adaugat: Camera web | 250.00 lei
+Eroare la adaugarea produsului: Pretul trebuie sa fie pozitiv sau zero si finit.
+Eroare la adaugarea produsului: Cantitatea trebuie sa fie un intreg pozitiv sau zero.
+Eroare la adaugarea produsului: Exista deja un produs cu acelasi nume.
+Produse disponibile: 6
+Laptop: 3500.00 lei, stoc 12, stoc peste 10: True
+Mouse: 75.00 lei, stoc 42, stoc peste 10: True
+Tastatura: 180.00 lei, stoc 24, stoc peste 10: True
+Monitor: 900.00 lei, stoc 11, stoc peste 10: True
+Casti: 200.00 lei, stoc 7, stoc peste 10: False
+Camera web: 250.00 lei, stoc 18, stoc peste 10: True
+
+=== POLIMORFISM - DISPLAY_INFO ===
+Angajat cu contract: Alex Johnson | email: alex@firma.ro | salariu: 5000.00 lei | ore: 8.00 | contract pana la: 2027-12-31
+Utilizator: Ana Popescu | email: ana@exemplu.ro | telefon: 0700000001 | bucati: 5 | cheltuit: 10650.00 lei | reducere: 10%
+Utilizator: Ioana Matei | email: ioana@exemplu.ro | telefon: 0700000003 | bucati: 2 | cheltuit: 275.00 lei
+Freelancer: Maria Ionescu | email: maria@firma.ro | salariu: 4000.00 lei | ore: 10.00 | proiecte: 3
+Utilizator: Radu Test | email: radu@exemplu.ro | telefon: 0700000002 | bucati: 2 | cheltuit: 1080.00 lei | reducere: 5%
