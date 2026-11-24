@@ -2,9 +2,11 @@ import random
 
 
 class Lotto:
-    def genereaza_numar(self):
-        return random.randint(1, 49)
+    def genereaza_numere(self):
+        return random.sample(range(1, 50), 6)
 
 
 joc = Lotto()
-print(joc.genereaza_numar())
+numere = joc.genereaza_numere()
+
+print("Numerele extrase sunt:", numere)
