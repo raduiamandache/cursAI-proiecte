@@ -1,177 +1,202 @@
 # Python & AI Engineering | Learning Portfolio
 
-A collection of hands-on Python projects, coursework assignments, and practical Git exercises documenting my progression from **Python fundamentals** to **object-oriented programming (OOP)** and structured application development.
+**Python fundamentals · Data structures · Object-oriented programming · Git & GitHub**
 
-I'm building this portfolio alongside my experience in **IT Operations and Digital Channels Support**, with a focus on writing maintainable code, handling real-world data, and developing automation skills.
+This repository documents my hands-on progression in Python programming, from small command-line assignments to modular applications with multiple classes, business rules, error handling and automated tests.
 
-> **Portfolio focus:** The final projects are highlighted below because they combine several concepts into larger, end-to-end solutions. All projects are educational, command-line Python applications.
+I bring an **IT Operations & Digital Channels Support** background to these projects, with a particular interest in clean, maintainable code and practical automation.
 
-## Featured projects
+> **Learning portfolio:** All applications are educational exercises, not production systems. The descriptions below reflect the source code currently included in this repository.
 
-### 1. Customer & Purchase Analytics — Introduction to Python Final Project
+## Portfolio at a glance
+
+| Learning track | Coursework | Final project |
+| --- | --- | --- |
+| [Introduction to Python Programming](Introduction_to_Python_Programming/Teme/) | **4 documented assignments** | [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py) |
+| [Object-Oriented Python and Core Data Structures](Oriented_Python_and_Core_data_structure/Teme/) | **4 documented assignments** | [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/) |
+| [Git & GitHub](Into_GitHUB/Lotto/) | Incremental Git exercises | [Lotto 6/49](Into_GitHUB/Lotto/01.exercitiuLotto.py) |
+
+## Featured final projects
+
+### 1. Customer & Purchase Analytics — Introduction to Python
 
 **Course:** Introduction to Python Programming  
-**Source code:** [View final project](Introduction_to_Python_Programming/Teme/Tema%20finala.py)
+**Code:** [View `Tema finala.py`](Introduction_to_Python_Programming/Teme/Tema%20finala.py)
 
-**Project overview**
+**Problem:** A small online-sales team needs a repeatable way to review a customer's purchase activity, classify the customer and calculate a discount on their next purchase.
 
-A command-line application that analyzes a customer's purchases over the previous year and determines their eligibility for a discount on a future order. The project models a simple customer-loyalty workflow for an online sales business.
+**Implemented features**
 
-**What the program does**
+- Asks for a full name, validates that it contains at least two words, and separates the name into components.
+- Collects the number of purchases made in the previous year and validates purchase values entered at the keyboard.
+- Calculates annual spending and counts purchases individually exceeding **10,000 RON**.
+- Assigns a customer tier using a dedicated `determina_statut()` function.
+- Calculates both the discount amount and discounted price for a new item.
+- Displays a readable breakdown for the customer.
 
-- Requests a full name and keeps asking until at least two words are provided.
-- Separates the customer's first and last name for further processing.
-- Reads the number of purchases and validates the entered amounts.
-- Calculates **total annual spending** and counts individual purchases exceeding **10,000 RON**.
-- Assigns a customer status using the business rules below.
-- Calculates the discount value and the final price of the customer's next item.
-- Displays a readable customer summary and the purchase calculation.
-
-| Customer status | Rule | Discount on next purchase |
+| Tier | Business rule | Next-purchase discount |
 | --- | --- | --- |
-| **VIP** | Total spending **> 100,000 RON** **and** more than **10 purchases** | **10%** |
-| **STANDARD** | All other cases | **5%** |
+| **VIP** | Spending **> 100,000 RON** **and** more than **10 purchases** | **10%** |
+| **STANDARD** | Any other case | **5%** |
 
-**Python concepts:** functions, `while` and `for` loops, input validation, strings and `split()`, numerical conversion, logical conditions, arithmetic, and formatted output.
-
-**Run from the repository root:**
+**Skills demonstrated:** Python functions, input validation, string processing, `while`/`for`, arithmetic, conditional logic, comparisons, logical operators and formatted console output.
 
 ```bash
 python3 "Introduction_to_Python_Programming/Teme/Tema finala.py"
 ```
 
-**What this project demonstrates:** implementing business rules from requirements, validating interactive inputs, aggregating transactional data, and translating results into user-friendly output.
-
----
+**Why it matters:** This is an end-to-end exercise in translating business requirements into calculations, validation rules and a usable command-line workflow.
 
 ### 2. Advanced Online Sales System — OOP Final Project
 
 **Course:** Object-Oriented Python and Core Data Structures  
-**Project folder:** [View source files](Oriented_Python_and_Core_data_structure/Teme/temafinala/)  
-**Detailed documentation:** [Project README](Oriented_Python_and_Core_data_structure/Teme/temafinala/README.md)  
-**Automated tests:** [test_project.py](Oriented_Python_and_Core_data_structure/Teme/temafinala/test_project.py)
+**Code:** [View full project](Oriented_Python_and_Core_data_structure/Teme/temafinala/)  
+**Detailed project guide:** [README](Oriented_Python_and_Core_data_structure/Teme/temafinala/README.md)  
+**Tests:** [test_project.py](Oriented_Python_and_Core_data_structure/Teme/temafinala/test_project.py)
 
-**Project overview**
+**Problem:** Build a modular simulation of an online-sales business that can manage customers, products and employees, combining OOP concepts with practical operations.
 
-A modular, command-line simulation of an online sales company. It brings together customer accounts, product inventory, purchasing, employee information, work-hour tracking, and discount policies in a multi-file OOP application.
+**Implemented features**
 
-**Main capabilities**
+- **Accounts:** Register users with simple email checks, reject duplicate email addresses and demonstrate authentication and logout behavior.
+- **Sales:** Record purchases, check inventory, reduce available stock, maintain purchase histories and track actual purchase values.
+- **Discounts:** Give `StandardUser` a **5%** calculation at or below **10,000 RON** of recorded spending, or **10%** above that threshold.
+- **Product management:** Add new items and reject invalid or duplicate products, prices and stock quantities with exception handling.
+- **Employees:** Model contracted staff and freelancers, record check-in/check-out times, track hours and award a separate **50% bonus** to the employee with the most hours.
+- **Automated checks:** Include Python `unittest` cases for class behavior, authentication, purchasing, discounts, inventory and error scenarios.
 
-- **Customer accounts:** register users, check email validity, prevent duplicate email registrations, and demonstrate login/logout behavior.
-- **Products & inventory:** add products, reject invalid prices or stock values, check inventory levels, and update stock after purchases.
-- **Purchase history:** store purchased product quantities and track spending using the transaction price at the time of purchase.
-- **Customer discounts:** calculate **5%** for `StandardUser` customers with spending at or below **10,000 RON**, and **10%** above that threshold. The demo displays a theoretical discount against recorded spending.
-- **Employees:** represent contracted employees and freelancers, log check-in/check-out times, and calculate working hours.
-- **Bonus calculation:** identify the employee with the most recorded hours and calculate a **50% bonus**, separately from base salary.
-- **Robustness:** handle invalid product data, insufficient stock, invalid purchase quantities, and failed authentication attempts.
-- **Testing:** include a `unittest` suite for account behavior, inventory, purchasing, discount boundaries, timesheets, and error handling.
-
-**OOP architecture**
+**Class structure**
 
 | Class | Responsibility |
 | --- | --- |
-| `Person` | Abstract base class for shared profile details and demo authentication |
-| `Employee` | Salary management, check-in/check-out, worked hours, and bonuses |
-| `ContractEmployee` | Employee with a contract expiration date |
-| `Freelancer` | Employee with an associated project count |
-| `User` | Customer details and purchase history |
-| `StandardUser` | Spending-based discount rules |
-| `Product` | Product details, private pricing, and stock management |
+| `Person` | Abstract base class defining shared person details and demo login behavior |
+| `Employee` | Salary, attendance, hours and bonus operations |
+| `ContractEmployee` | Contract end date |
+| `Freelancer` | Assigned project count |
+| `User` | Customer profile and purchase history |
+| `StandardUser` | Spending-based discount calculations |
+| `Product` | Product details, pricing and stock |
 
-**Python concepts:** abstract classes (`ABC`), inheritance, encapsulation, polymorphism, getters/setters, dictionaries, sets, lists, `lambda`, exceptions, modules, and unit testing.
-
-**Run from the repository root:**
+**Skills demonstrated:** abstract classes (`ABC`), inheritance, polymorphism, encapsulation, getters/setters, dictionaries, sets, lists, `lambda`, modules, exceptions and automated unit testing.
 
 ```bash
 cd Oriented_Python_and_Core_data_structure/Teme/temafinala
 python3 main.py
+python3 main.py --interactive   # Optional keyboard-input demo
+python3 -m unittest -v         # Automated tests
 ```
 
-To try the optional interactive data-entry flow:
+**Why it matters:** The project combines multiple modules and responsibilities, making it the most substantial demonstration of Python application structure in this portfolio.
 
-```bash
-python3 main.py --interactive
-```
-
-To run the included automated tests:
-
-```bash
-python3 -m unittest -v
-```
-
-**Example scenario in the project:** a customer purchases three laptops and two mice for a recorded total of **10,650 RON**, qualifying for the **10%** discount tier. Employee attendance data is also used to determine who receives the work-hours bonus.
-
-**What this project demonstrates:** organizing a larger Python application into reusable classes and modules; separating responsibilities; expressing business rules; validating operations; and covering edge cases with tests.
-
-> **Scope note:** Authentication in this project is for learning OOP concepts. It uses demonstration credentials and is **not** a production security implementation.
+> **Security note:** Authentication uses demonstration credentials for OOP practice. It is not a production-ready authentication system.
 
 ---
 
-## Object-Oriented Python — Homework projects
+## Introduction to Python Programming — All four homework assignments
 
-These assignments build progressively toward the final online sales system.
+**Course folder:** [Browse exercises and homework](Introduction_to_Python_Programming/)  
+**Homework folder:** [View all four assignments and the final project](Introduction_to_Python_Programming/Teme/)
+
+### Homework 1 — Weekly Customer Traffic Analysis
+
+**Code:** [01.tema1.py](Introduction_to_Python_Programming/Teme/01.tema1.py)
+
+**Goal:** Compare customer visits across a seven-day week and determine whether the week met specific business conditions.
+
+**What it does:** Reads customer counts for Monday through Sunday, calculates weekly totals and weekday/weekend totals, checks whether Sunday outperformed Saturday and evaluates whether the week met a defined success rule.
+
+**Skills practiced:** variables, `input()`, integer conversion, arithmetic operators, Boolean expressions, comparisons and f-string output.
+
+### Homework 2 — Advanced Weekly Customer Analysis
+
+**Code:** [01.tema2.py](Introduction_to_Python_Programming/Teme/01.tema2.py)
+
+**Goal:** Extend the weekly traffic analysis with more informative decision-making messages.
+
+**What it does:** Calculates customer totals, compares weekend days and weekdays against weekends, and checks whether both, one or neither weekend day exceeded **100 customers**.
+
+**Skills practiced:** `if`/`elif`/`else`, combined Boolean conditions, the conditional expression, user input and formatted reporting.
+
+### Homework 3 — Order & Payment Validation
+
+**Code:** [01.tema3.py](Introduction_to_Python_Programming/Teme/01.tema3.py)
+
+**Goal:** Accept an order only if its basic details meet the exercise rules.
+
+**What it does:** Asks for a product count (**1–50**), a positive order amount and a payment state (`platit`, `neplatit` or `in asteptare`). It continues asking until a valid paid order is supplied, showing distinct messages for unpaid, pending or unknown payment states.
+
+**Skills practiced:** `while`, `continue`, `break`, numerical and string input, validation and conditional branching.
+
+### Homework 4 — Customer Name / Vowel Counter
+
+**Code:** [01.tema4.py](Introduction_to_Python_Programming/Teme/01.tema4.py)
+
+**Goal:** Practice writing reusable functions and processing strings character by character.
+
+**What it does:** Defines `numar_vocale()` to count vowels in a name, including uppercase and lowercase Latin vowels, repeatedly asks for a customer name and ends the loop when a name contains no such vowels.
+
+**Skills practiced:** function definitions, parameters and return values, lists, `for`, membership tests, counters and loop control.
+
+**Final milestone:** [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py) brings these fundamentals together in one customer-loyalty application, described in detail above.
+
+---
+
+## Object-Oriented Python and Core Data Structures — All four homework assignments
+
+**Course folder:** [Browse coursework](Oriented_Python_and_Core_data_structure/)  
+**Homework folder:** [View all four assignments and the final project](Oriented_Python_and_Core_data_structure/Teme/)
 
 ### Homework 1 — Product Inventory & Sales Analysis
 
 **Code:** [01.tema1.py](Oriented_Python_and_Core_data_structure/Teme/tema1/01.tema1.py)
 
-Analyzes a dictionary of product sales, calculates total units sold, identifies best- and worst-selling products, flags products with fewer than 50 sales, checks for negative quantities, and recalculates results after inventory data changes.
+**Goal:** Analyze product sales recorded in a Python dictionary.
 
-**Key concepts:** dictionaries, iteration, functions, `sum()`, `min()`, `max()`, and data validation.
+**What it does:** Calculates total units sold; identifies highest- and lowest-selling products; flags products with fewer than **50** sales; rejects negative sales quantities; adds a missing webcam item and updates monitor sales before recalculating the analysis.
+
+**Skills practiced:** dictionaries, `.items()`, loops, functions, `sum()`, `min()`, `max()`, `lambda`-style key selection and validation.
 
 ### Homework 2 — Modular Sales Analysis & Refactoring
 
 **Code:** [main.py](Oriented_Python_and_Core_data_structure/Teme/tema2/main.py) · [sales_operations.py](Oriented_Python_and_Core_data_structure/Teme/tema2/sales_operations.py)
 
-Refactors the inventory analysis into a separate module of reusable functions. Adds stricter validation, safe product lookups and updates, handling of missing items, and filtering of low-selling products.
+**Goal:** Refactor the inventory analysis into a reusable module instead of keeping every operation in one script.
 
-**Key concepts:** modular programming, reusable functions, exception handling, dictionaries, `filter()`, and `lambda`.
+**What it does:** Separates the application entry point from functions for input validation, sales totals, highest/lowest sellers, safe product lookup, adding missing items, updating quantities and identifying products with low sales.
 
-### Homework 3 — Online Store Domain Classes
+**Skills practiced:** modules and imports, functional decomposition, dictionaries, `try`/`except`, `KeyError`, `filter()` and `lambda`.
 
-**Code:** [View project files](Oriented_Python_and_Core_data_structure/Teme/tema3/)
+### Homework 3 — Product, Employee & User Classes
 
-Introduces `Product`, `Employee`, and `User` classes in separate modules. Demonstrates product inventory checks, basic employee email verification and salary increases, customer purchase history, and spending calculations through a main application script.
+**Code:** [View `tema3/`](Oriented_Python_and_Core_data_structure/Teme/tema3/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema3/main.py)
 
-**Key concepts:** class design, constructors, instance attributes, methods, object composition, and imports.
+**Goal:** Model an online store using separate Python classes for important business entities.
 
-### Homework 4 — Inheritance, Encapsulation & Polymorphism
+**What it does:** Creates `Product`, `Employee` and `User` classes; instantiates products, employees and customers; demonstrates stock checks, basic email verification, salary increases, adding purchased products and spending summaries.
 
-**Code:** [View project files](Oriented_Python_and_Core_data_structure/Teme/tema4/)
+**Skills practiced:** class definitions, constructors (`__init__`), instance attributes, object methods, imports and lists of objects.
 
-Extends the store model with a shared `Person` abstraction, inherited employee/customer behavior, controlled access to attributes, and different `display_info()` implementations. Includes invalid-input handling and demonstrations of getters/setters.
+### Homework 4 — Abstraction, Inheritance & Encapsulation
 
-**Key concepts:** abstraction, inheritance, encapsulation, polymorphism, method overriding, and defensive programming.
+**Code:** [View `tema4/`](Oriented_Python_and_Core_data_structure/Teme/tema4/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema4/main.py)
 
----
+**Goal:** Extend the earlier store model with shared behavior and controlled access to object properties.
 
-## Introduction to Python — Homework projects
+**What it does:** Introduces an abstract `Person` class; demonstrates inheritance in `Employee` and `User`; uses getters and setters for several properties; handles an intentionally invalid product price; and compares `display_info()` behavior across object types.
 
-| Assignment | Project focus | Source |
-| --- | --- | --- |
-| **Homework 1** | Weekly customer traffic: totals, weekday vs. weekend comparisons, and success conditions | [View code](Introduction_to_Python_Programming/Teme/01.tema1.py) |
-| **Homework 2** | Expanded weekly customer analysis with conditional business messages and weekend thresholds | [View code](Introduction_to_Python_Programming/Teme/01.tema2.py) |
-| **Homework 3** | Order validation using product count, order amount, and payment status | [View code](Introduction_to_Python_Programming/Teme/01.tema3.py) |
-| **Homework 4** | Reusable vowel-counting function with repeated user input and a stopping condition | [View code](Introduction_to_Python_Programming/Teme/01.tema4.py) |
+**Skills practiced:** abstract base classes, inheritance, encapsulation, method overriding, polymorphism and exception handling.
 
-Together, these assignments cover data types, operators, conditions, loops, functions, string handling, and interactive programs.
+**Final milestone:** [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/) expands the model with additional employee and user types, real purchase quantities, time tracking, discounts and automated tests, described in detail above.
 
 ---
 
-## Git Practice Project — Lotto 6/49
+## Git & GitHub Practice — Lotto 6/49
 
-**Course:** Introduction to Git & GitHub  
-**Source code:** [01.exercitiuLotto.py](Into_GitHUB/Lotto/01.exercitiuLotto.py)
+**Code:** [01.exercitiuLotto.py](Into_GitHUB/Lotto/01.exercitiuLotto.py)
 
-A command-line lottery game created through incremental Git exercises:
+A console lottery exercise developed in stages to learn Git version control. The Python application generates **six different numbers** from 1 to 49, lets the user enter a valid six-number ticket, counts matches and prints a result for prize categories **1–4** (six, five, four or three correct guesses).
 
-1. Generate random numbers from **1 to 49** using a `Lotto` class.
-2. Draw **six unique numbers** with `random.sample()`.
-3. Introduce a `Ticket` class to collect and validate six different player-selected numbers.
-4. Compare the ticket to the draw and count matching numbers.
-5. Report the prize category: **6 matches = Category 1; 5 = Category 2; 4 = Category 3; 3 = Category 4**.
-
-**Git concepts practiced:** `git status`, `git add`, staging, `git diff`, `git diff --cached`, `git commit`, and `git log --oneline`.
+**Skills practiced:** classes, `random.sample()`, sets of unique choices through validation, `try`/`except`, loops, `git status`, `git add`, `git diff`, `git commit`, `git log` and `git push`.
 
 ```bash
 python3 Into_GitHUB/Lotto/01.exercitiuLotto.py
@@ -179,55 +204,35 @@ python3 Into_GitHUB/Lotto/01.exercitiuLotto.py
 
 ---
 
-## Repository structure
+## Running projects locally
 
-```text
-cursAI-proiecte/
-├── Introduction_to_Python_Programming/
-│   ├── Curs 1/ ... Curs 7/
-│   └── Teme/
-│       ├── 01.tema1.py ... 01.tema4.py
-│       └── Tema finala.py
-├── Oriented_Python_and_Core_data_structure/
-│   ├── Curs1/ ... Curs4/
-│   └── Teme/
-│       ├── tema1/
-│       ├── tema2/
-│       ├── tema3/
-│       ├── tema4/
-│       └── temafinala/
-├── IntoToGitHub/           # Earlier Git learning materials
-├── Into_GitHUB/Lotto/      # Lotto practice project
-└── README.md
-```
-
-The coursework folders also contain additional exercises and learning materials. The tree above is an overview rather than a complete file listing.
-
-## Tools & technologies
-
-**Language:** Python 3  
-**Development:** Visual Studio Code, macOS, Terminal  
-**Version control:** Git, GitHub  
-**Core skills:** procedural programming, collections, data validation, modular design, OOP, exception handling, and `unittest`
-
-## How to explore the portfolio
+**Requirements:** Python 3; Git if cloning the repository. The exercises use the Python standard library and work in the terminal on macOS or other systems with Python installed.
 
 ```bash
 git clone https://github.com/raduiamandache/cursAI-proiecte.git
 cd cursAI-proiecte
+
+# Example: Intro Python final project
+python3 "Introduction_to_Python_Programming/Teme/Tema finala.py"
+
+# Example: OOP Homework 2
+python3 Oriented_Python_and_Core_data_structure/Teme/tema2/main.py
 ```
 
-Open a project from the links above and follow its run instructions. Most projects use Python's standard library and are designed to run locally from the command line. Some require interactive input.
+Some exercises prompt for keyboard input. For the OOP final project, enter its own folder before running `main.py` and its tests.
 
-## Learning progress
+## Development environment and topics
 
-- **Python foundations:** expressions, branching, loops, functions, strings, and practical input validation.
-- **Python final project:** customer purchase analysis, VIP/STANDARD classification, and discount calculation.
-- **OOP & core data structures:** collections, modularity, classes, inheritance, encapsulation, abstraction, and testing.
-- **OOP final project:** multi-module online sales system with customers, inventory, employees, and automated test coverage.
-- **2026-11-24 — Git & GitHub:** incremental Lotto 6/49 development and version-control workflow.
+**Tools:** Python 3, VS Code, Git, GitHub, macOS Terminal  
+**Topics:** data types, conditions, loops, string processing, functions, dictionaries, sets, modules, classes, inheritance, abstraction, encapsulation, polymorphism, exceptions and `unittest`.
 
-This is a continuously evolving learning portfolio. New coursework and project documentation will be added as modules are completed.
+## Learning timeline
+
+- **Python basics:** four incremental homework assignments, followed by customer purchase analysis.
+- **OOP and data structures:** four assignments developing sales analytics and class design, followed by the multi-module online-sales final project.
+- **24 November 2026:** Git/GitHub practical exercises with Lotto 6/49.
+
+I update this portfolio as I complete additional courses, exercises and projects.
 
 ## Author
 
