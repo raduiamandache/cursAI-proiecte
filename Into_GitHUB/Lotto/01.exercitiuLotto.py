@@ -30,7 +30,25 @@ class Ticket:
                 print("Introdu un numar valid!")
 
     def verifica_bilet(self, numere_extrase):
-        return sorted(self.numere) == sorted(numere_extrase)
+        numere_ghicite = 0
+
+        for numar in self.numere:
+            if numar in numere_extrase:
+                numere_ghicite += 1
+
+        return numere_ghicite
+
+    def afiseaza_categoria(self, numere_ghicite):
+        if numere_ghicite == 6:
+            print("Categoria 1 - Ai ghicit 6 numere!")
+        elif numere_ghicite == 5:
+            print("Categoria 2 - Ai ghicit 5 numere!")
+        elif numere_ghicite == 4:
+            print("Categoria 3 - Ai ghicit 4 numere!")
+        elif numere_ghicite == 3:
+            print("Categoria 4 - Ai ghicit 3 numere!")
+        else:
+            print("Nu ai castigat de data aceasta!")
 
 
 # Generam numerele castigatoare
@@ -41,11 +59,13 @@ numere_extrase = joc.genereaza_numere()
 bilet = Ticket()
 bilet.citeste_numere()
 
-# Afisam rezultatul
-print("Numerele tale:", bilet.numere)
-print("Numerele extrase:", numere_extrase)
+# Verificam cate numere au fost ghicite
+numere_ghicite = bilet.verifica_bilet(numere_extrase)
 
-if bilet.verifica_bilet(numere_extrase):
-    print("Felicitari! Ai castigat!")
-else:
-    print("Din pacate, nu ai castigat!")
+# Afisam rezultatele
+print("\nNumerele tale:", sorted(bilet.numere))
+print("Numerele extrase:", sorted(numere_extrase))
+print("Ai ghicit", numere_ghicite, "numere!")
+
+# Afisam categoria
+bilet.afiseaza_categoria(numere_ghicite)
