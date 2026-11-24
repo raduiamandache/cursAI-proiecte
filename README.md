@@ -18,6 +18,34 @@ I work in **IT operations and digital channels support**, with experience in app
 
 > **Work in progress:** Coursework files and project folders are being added progressively. The repository structure will evolve as I complete new modules.
 
+## Featured practice project: Lotto 6/49
+
+**Folder:** [`Lotto/`](Lotto/)
+
+A console-based Python exercise built incrementally during Git training.
+
+- **Step 1:** Create a `Lotto` class and draw one random number between 1 and 49.
+- **Step 2:** Generate six distinct numbers using `random.sample()`.
+- **Step 3:** Add a `Ticket` class that collects six distinct user-selected numbers, validating input with `try`/`except`.
+- **Step 4:** Compare the ticket with the draw, count matching numbers, and report the result by prize category:
+  - Category 1: six matches
+  - Category 2: five matches
+  - Category 3: four matches
+  - Category 4: three matches
+  - Fewer than three matches: no prize
+
+Run the game from the repository root:
+
+```bash
+python3 Lotto/number.py
+```
+
+**Git concepts practiced:** `git status`, `git add`, staging area, `git diff`, `git diff --cached`, `git commit`, `git log --oneline`, and `git push`.
+
+## Learning log
+
+- **2026-11-24 — Git / Lotto:** Developed Lotto 6/49 in incremental steps, practiced inspecting changes and commit history, and learned to stage and commit project updates.
+
 ## Technologies & tools
 
 - Python 3
@@ -47,7 +75,7 @@ Some exercises ask for keyboard input or have their own instructions.
 - Writing readable, well-structured Python code.
 - Applying OOP concepts to practical tasks.
 - Handling invalid input and errors safely.
-- Building a consistent Git workflow with meaningful commits.
+- Building a consistent Git workflow with numbered commits.
 - Exploring how Python can support IT operations and automation.
 
 ## Repository status
