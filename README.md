@@ -12,14 +12,102 @@ I bring an **IT Operations & Digital Channels Support** background to these proj
 
 | Learning track | Coursework | Final project |
 | --- | --- | --- |
-| [Introduction to Python Programming](Introduction_to_Python_Programming/Teme/) | 4 assignments | [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py) |
-| [Object-Oriented Python and Core Data Structures](Oriented_Python_and_Core_data_structure/Teme/) | 4 assignments | [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/) |
-| [Git & GitHub](Into_GitHUB/Lotto/) | Incremental Git exercises | [Lotto 6/49](Into_GitHUB/Lotto/01.exercitiuLotto.py) |
-| [Data Management and Storage with Python](Data_Management_and_Storage_with_Python/) | 8 notebooks and 7 practical exercises | In progress |
+| [Introduction to Python Programming](Introduction_to_Python_Programming/) | 7 live sessions · 4 assignments | [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py) |
+| [Object-Oriented Python and Core Data Structures](Oriented_Python_and_Core_data_structure/) | 4 live sessions · 4 assignments | [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/) |
+| [Git & GitHub](Into_GitHUB/Lotto/) | 1 course · practical exercise | [Lotto 6/49](Into_GitHUB/Lotto/01.exercitiuLotto.py) |
+| [Data Management and Storage with Python](Data_Management_and_Storage_with_Python/) | 2 live sessions · 15 learning items | In progress |
 
-## Featured final projects
+## Contents
 
-### 1. Customer & Purchase Analytics — Introduction to Python
+1. [Introduction to Python Programming](#1-introduction-to-python-programming)
+2. [Object-Oriented Python and Core Data Structures](#2-object-oriented-python-and-core-data-structures)
+3. [Git & GitHub](#3-git--github)
+4. [Data Management and Storage with Python](#4-data-management-and-storage-with-python)
+5. [Running projects locally](#running-projects-locally)
+
+---
+
+## 1. Introduction to Python Programming
+
+**Course folder:** [Browse all materials](Introduction_to_Python_Programming/)
+
+**Status:** Completed coursework and final project.
+
+### Course 1 — Python Essentials
+
+**Code:** [Course 1](Introduction_to_Python_Programming/Curs%201/)
+
+Hello World, arithmetic operations, basic data types, strings and an introductory practice task.
+
+### Course 2 — Variables, Types and User Input
+
+**Code:** [Course 2](Introduction_to_Python_Programming/Curs%202/)
+
+Syntax and logic errors, variables and constants, mathematical operations, type conversion, keyboard input, rounding, accounting approximation and currency conversion.
+
+### Course 3 — Conditional Logic and Practical Calculations
+
+**Code:** [Course 3](Introduction_to_Python_Programming/Curs%203/)
+
+Circle radius calculations with and without the math module, freelancer calculations, conditions, VAT calculations with DRY refactoring and age-based branching.
+
+### Course 4 — Recap and While Loops
+
+**Code:** [Course 4](Introduction_to_Python_Programming/Curs%204/)
+
+Recap notebook, even/odd number checks and while-loop practice.
+
+### Course 5 — Loops and Number Games
+
+**Code:** [Course 5](Introduction_to_Python_Programming/Curs%205/)
+
+Random number guessing, repeated attempts, a three-attempt limit and the BOLTZ number exercise using while and for loops.
+
+### Course 6 — Functions, Lists and Iteration
+
+**Code:** [Course 6](Introduction_to_Python_Programming/Curs%206/)
+
+Year ranges, rectangle rendering, separating odd and even numbers and pairwise addition of lists of equal or unequal lengths.
+
+### Course 7 — Functions and Calendar Logic
+
+**Code:** [Course 7](Introduction_to_Python_Programming/Curs%207/)
+
+Access-validation functions, alternative condition structures, month lookup and leap-year calculations.
+
+### Homework 1 — Weekly Customer Traffic Analysis
+
+**Code:** [01.tema1.py](Introduction_to_Python_Programming/Teme/01.tema1.py)
+
+Collects daily customer counts, calculates weekly and weekday/weekend totals, compares Sunday with Saturday and evaluates a defined weekly success rule.
+
+**Skills:** variables, input, integer conversion, arithmetic, Boolean expressions and f-strings.
+
+### Homework 2 — Advanced Weekly Customer Analysis
+
+**Code:** [01.tema2.py](Introduction_to_Python_Programming/Teme/01.tema2.py)
+
+Extends the weekly analysis with conditional reporting and checks whether both, one or neither weekend day exceeded 100 customers.
+
+**Skills:** if/elif/else, combined conditions, conditional expressions and formatted reporting.
+
+### Homework 3 — Order & Payment Validation
+
+**Code:** [01.tema3.py](Introduction_to_Python_Programming/Teme/01.tema3.py)
+
+Validates a product count of 1–50, a positive order amount and payment status. Repeats until a valid paid order is supplied, with distinct messages for unpaid, pending and unknown states.
+
+**Skills:** while, continue, break, input validation and branching.
+
+### Homework 4 — Customer Name / Vowel Counter
+
+**Code:** [01.tema4.py](Introduction_to_Python_Programming/Teme/01.tema4.py)
+
+Uses `numar_vocale()` to count uppercase and lowercase Latin vowels in customer names, repeating until a name contains no such vowels.
+
+**Skills:** functions, parameters, return values, lists, membership tests and counters.
+
+### Final Project — Customer & Purchase Analytics
 
 **Code:** [View final project](Introduction_to_Python_Programming/Teme/Tema%20finala.py)
 
@@ -46,7 +134,71 @@ python3 "Introduction_to_Python_Programming/Teme/Tema finala.py"
 
 **Why it matters:** An end-to-end exercise in translating business requirements into calculations, validation rules and a usable command-line workflow.
 
-### 2. Advanced Online Sales System — OOP Final Project
+---
+
+## 2. Object-Oriented Python and Core Data Structures
+
+**Course folder:** [Browse all materials](Oriented_Python_and_Core_data_structure/) · [PDF course materials](Oriented_Python_and_Core_data_structure/cursuri/)
+
+**Status:** Completed coursework and final project. Live sessions and PDF materials are kept separate.
+
+### Course 1 — Dictionaries and String Processing
+
+**Code:** [Course 1](Oriented_Python_and_Core_data_structure/Curs1/)
+
+Grade lookup, multilingual greetings, reusable greeting functions and palindrome checking.
+
+### Course 2 — Collections and Introduction to Classes
+
+**Code:** [Course 2](Oriented_Python_and_Core_data_structure/Curs2/)
+
+Word filtering, second-smallest distinct value using sorted sets, and an Account class with deposits, withdrawals and balance validation.
+
+### Course 3 — Text Processing and Object-Oriented Calculations
+
+**Code:** [Course 3](Oriented_Python_and_Core_data_structure/Curs3/)
+
+Vowel/consonant counting, a text-processing class, string reversal and a multi-currency banknote calculation class.
+
+### Course 4 — Practical Class Design
+
+**Code:** [Course 4](Oriented_Python_and_Core_data_structure/Curs4/)
+
+Employee salary operations, Point geometry and distance calculations, and an STBCard simulation with credit, journey validation and recharging.
+
+### Homework 1 — Product Inventory & Sales Analysis
+
+**Code:** [01.tema1.py](Oriented_Python_and_Core_data_structure/Teme/tema1/01.tema1.py)
+
+Calculates total units sold, identifies best and worst sellers, flags products below 50 sales, rejects negative quantities and updates the inventory before recalculating results.
+
+**Skills:** dictionaries, items, loops, functions, sum, min, max and validation.
+
+### Homework 2 — Modular Sales Analysis & Refactoring
+
+**Code:** [main.py](Oriented_Python_and_Core_data_structure/Teme/tema2/main.py) · [sales_operations.py](Oriented_Python_and_Core_data_structure/Teme/tema2/sales_operations.py)
+
+Separates the application entry point from reusable functions for validation, sales totals, product lookup, inventory updates and low-sales filtering.
+
+**Skills:** modules, imports, functional decomposition, try/except, KeyError, filter and lambda.
+
+### Homework 3 — Product, Employee & User Classes
+
+**Code:** [View assignment](Oriented_Python_and_Core_data_structure/Teme/tema3/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema3/main.py)
+
+Models an online store with Product, Employee and User classes, demonstrating stock checks, basic email verification, salary increases, purchased products and spending summaries.
+
+**Skills:** constructors, instance attributes, methods, imports and lists of objects.
+
+### Homework 4 — Abstraction, Inheritance & Encapsulation
+
+**Code:** [View assignment](Oriented_Python_and_Core_data_structure/Teme/tema4/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema4/main.py)
+
+Introduces an abstract Person class, Employee and User inheritance, controlled property access, invalid price handling and polymorphic display behavior.
+
+**Skills:** abstract base classes, inheritance, encapsulation, overriding, polymorphism and exceptions.
+
+### Final Project — Advanced Online Sales System
 
 **Code:** [View full project](Oriented_Python_and_Core_data_structure/Teme/temafinala/) · [Project documentation](Oriented_Python_and_Core_data_structure/Teme/temafinala/README.md) · [Automated tests](Oriented_Python_and_Core_data_structure/Teme/temafinala/test_project.py)
 
@@ -86,87 +238,17 @@ python3 -m unittest -v
 
 ---
 
-## Introduction to Python Programming — Homework assignments
+## 3. Git & GitHub
 
-[Course folder](Introduction_to_Python_Programming/) · [All assignments](Introduction_to_Python_Programming/Teme/)
+**Course folder:** [Browse Git coursework](Into_GitHUB/)
 
-### Homework 1 — Weekly Customer Traffic Analysis
+### Course 1 — Version Control Fundamentals
 
-**Code:** [01.tema1.py](Introduction_to_Python_Programming/Teme/01.tema1.py)
+**Course material:** [01.curs1.txt](Into_GitHUB/01.curs1.txt)
 
-Collects daily customer counts, calculates weekly and weekday/weekend totals, compares Sunday with Saturday and evaluates a defined weekly success rule.
+Git practice and repository workflow, including staging, commits and pushing changes as demonstrated in the practical exercise below.
 
-**Skills:** variables, input, integer conversion, arithmetic, Boolean expressions and f-strings.
-
-### Homework 2 — Advanced Weekly Customer Analysis
-
-**Code:** [01.tema2.py](Introduction_to_Python_Programming/Teme/01.tema2.py)
-
-Extends the weekly analysis with conditional reporting and checks whether both, one or neither weekend day exceeded 100 customers.
-
-**Skills:** if/elif/else, combined conditions, conditional expressions and formatted reporting.
-
-### Homework 3 — Order & Payment Validation
-
-**Code:** [01.tema3.py](Introduction_to_Python_Programming/Teme/01.tema3.py)
-
-Validates a product count of 1–50, a positive order amount and payment status. Repeats until a valid paid order is supplied, with distinct messages for unpaid, pending and unknown states.
-
-**Skills:** while, continue, break, input validation and branching.
-
-### Homework 4 — Customer Name / Vowel Counter
-
-**Code:** [01.tema4.py](Introduction_to_Python_Programming/Teme/01.tema4.py)
-
-Uses `numar_vocale()` to count uppercase and lowercase Latin vowels in customer names, repeating until a name contains no such vowels.
-
-**Skills:** functions, parameters, return values, lists, membership tests and counters.
-
-**Final milestone:** [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py).
-
----
-
-## Object-Oriented Python and Core Data Structures — Homework assignments
-
-[Course folder](Oriented_Python_and_Core_data_structure/) · [All assignments](Oriented_Python_and_Core_data_structure/Teme/)
-
-### Homework 1 — Product Inventory & Sales Analysis
-
-**Code:** [01.tema1.py](Oriented_Python_and_Core_data_structure/Teme/tema1/01.tema1.py)
-
-Calculates total units sold, identifies best and worst sellers, flags products below 50 sales, rejects negative quantities and updates the inventory before recalculating results.
-
-**Skills:** dictionaries, items, loops, functions, sum, min, max and validation.
-
-### Homework 2 — Modular Sales Analysis & Refactoring
-
-**Code:** [main.py](Oriented_Python_and_Core_data_structure/Teme/tema2/main.py) · [sales_operations.py](Oriented_Python_and_Core_data_structure/Teme/tema2/sales_operations.py)
-
-Separates the application entry point from reusable functions for validation, sales totals, product lookup, inventory updates and low-sales filtering.
-
-**Skills:** modules, imports, functional decomposition, try/except, KeyError, filter and lambda.
-
-### Homework 3 — Product, Employee & User Classes
-
-**Code:** [View assignment](Oriented_Python_and_Core_data_structure/Teme/tema3/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema3/main.py)
-
-Models an online store with Product, Employee and User classes, demonstrating stock checks, basic email verification, salary increases, purchased products and spending summaries.
-
-**Skills:** constructors, instance attributes, methods, imports and lists of objects.
-
-### Homework 4 — Abstraction, Inheritance & Encapsulation
-
-**Code:** [View assignment](Oriented_Python_and_Core_data_structure/Teme/tema4/) · [main.py](Oriented_Python_and_Core_data_structure/Teme/tema4/main.py)
-
-Introduces an abstract Person class, Employee and User inheritance, controlled property access, invalid price handling and polymorphic display behavior.
-
-**Skills:** abstract base classes, inheritance, encapsulation, overriding, polymorphism and exceptions.
-
-**Final milestone:** [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/).
-
----
-
-## Git & GitHub Practice — Lotto 6/49
+### Practical Project — Lotto 6/49
 
 **Code:** [01.exercitiuLotto.py](Into_GitHUB/Lotto/01.exercitiuLotto.py)
 
@@ -180,7 +262,7 @@ python3 Into_GitHUB/Lotto/01.exercitiuLotto.py
 
 ---
 
-## Data Management and Storage with Python
+## 4. Data Management and Storage with Python
 
 **Course folder:** [Browse coursework](Data_Management_and_Storage_with_Python/)
 
@@ -188,36 +270,105 @@ python3 Into_GitHUB/Lotto/01.exercitiuLotto.py
 
 This module extends Python fundamentals into structured data processing, file management, REST API integration and practical automation.
 
-### Live Session 1 — File Handling and API Fundamentals
+### Course 1 (Live) — File Handling and API Fundamentals
 
 **Course materials:** [Curs1](Data_Management_and_Storage_with_Python/Curs1/)
 
-| No. | Notebook | Practical focus |
-| --- | --- | --- |
-| 01 | [Text files](Data_Management_and_Storage_with_Python/Curs1/01.lucru_cu_fisiere_text.ipynb) | Read, write and append; context managers and file modes |
-| 02 | [CSV files](Data_Management_and_Storage_with_Python/Curs1/02.lucru_cu_fisiere_csv.ipynb) | Manual parsing, string manipulation and DictReader |
-| 03 | [JSON files](Data_Management_and_Storage_with_Python/Curs1/03.lucru_cu_fisier_json.ipynb) | Serialization, deserialization and local persistence |
-| 04 | [HTTP requests](Data_Management_and_Storage_with_Python/Curs1/04.requests.ipynb) | HTTP GET, status codes and saving HTML |
-| 05 | [Library installation](Data_Management_and_Storage_with_Python/Curs1/05.instalarea_unei_librarii.ipynb) | PyPI and pip package management |
-| 06 | [JSON with Requests](Data_Management_and_Storage_with_Python/Curs1/06.citirea_unui_json_cu_requests.ipynb) | Retrieve and save JSON and HTML responses from HTTPBin |
-| 07 | [Country code lookup](Data_Management_and_Storage_with_Python/Curs1/07.exercitiu_tari.ipynb) | API integration and dictionary reversal for name-based lookups |
-| 08 | [Europe and South America](Data_Management_and_Storage_with_Python/Curs1/08.exercitiu_europa_america_de_sud.ipynb) | Combine country and continent datasets, filter and sort countries |
+#### Exercise 01 — Text files
+
+**Code:** [Text files](Data_Management_and_Storage_with_Python/Curs1/01.lucru_cu_fisiere_text.ipynb)
+
+Read, write and append; context managers and file modes.
+
+#### Exercise 02 — CSV files
+
+**Code:** [CSV files](Data_Management_and_Storage_with_Python/Curs1/02.lucru_cu_fisiere_csv.ipynb)
+
+Manual parsing, string manipulation and DictReader.
+
+#### Exercise 03 — JSON files
+
+**Code:** [JSON files](Data_Management_and_Storage_with_Python/Curs1/03.lucru_cu_fisier_json.ipynb)
+
+Serialization, deserialization and local persistence.
+
+#### Exercise 04 — HTTP requests
+
+**Code:** [HTTP requests](Data_Management_and_Storage_with_Python/Curs1/04.requests.ipynb)
+
+HTTP GET, status codes and saving HTML.
+
+#### Exercise 05 — Library installation
+
+**Code:** [Library installation](Data_Management_and_Storage_with_Python/Curs1/05.instalarea_unei_librarii.ipynb)
+
+PyPI and pip package management.
+
+#### Exercise 06 — JSON with Requests
+
+**Code:** [JSON with Requests](Data_Management_and_Storage_with_Python/Curs1/06.citirea_unui_json_cu_requests.ipynb)
+
+Retrieve and save JSON and HTML responses from HTTPBin.
+
+#### Exercise 07 — Country code lookup
+
+**Code:** [Country code lookup](Data_Management_and_Storage_with_Python/Curs1/07.exercitiu_tari.ipynb)
+
+API integration and dictionary reversal for name-based lookups.
+
+#### Exercise 08 — Europe and South America
+
+**Code:** [Europe and South America](Data_Management_and_Storage_with_Python/Curs1/08.exercitiu_europa_america_de_sud.ipynb)
+
+Combine country and continent datasets, filter and sort countries.
 
 Original course notebooks are retained alongside their companion text, CSV, JSON and HTML files.
 
-### Live Session 2 — REST APIs, Data Formats and Binary Files
+### Course 2 (Live) — REST APIs, Data Formats and Binary Files
 
 **Code:** [Curs2](Data_Management_and_Storage_with_Python/Curs2/)
 
-| No. | Exercise | Practical focus |
-| --- | --- | --- |
-| 01 | [Random User — JSON](Data_Management_and_Storage_with_Python/Curs2/01_random_user.py) | Deserialize JSON, navigate nested dictionaries and lists, format names according to gender |
-| 02 | [Random User — CSV](Data_Management_and_Storage_with_Python/Curs2/02_random_user_csv.py) | Parse CSV responses with csv.DictReader |
-| 03 | [Random User — XML](Data_Management_and_Storage_with_Python/Curs2/03_random_user_XML.py) | Parse XML and extract nested elements with ElementTree |
-| 04 | [Image download](Data_Management_and_Storage_with_Python/Curs2/04_download_image.py) | Retrieve binary content and save JPEG files |
-| 05 | [Random User — YAML](Data_Management_and_Storage_with_Python/Curs2/05_random_user_yaml.py) | Deserialize YAML with PyYAML |
-| 06 | [Dad Joke — JSON](Data_Management_and_Storage_with_Python/Curs2/06_dad_joke_json.py) | HTTP Accept headers and JSON content negotiation |
-| 07 | [Dad Joke — Search and image download](Data_Management_and_Storage_with_Python/Curs2/07_dad_joke_search.py) | Keyword searches, query parameters, joke ID extraction and PNG downloads |
+#### Exercise 01 — Random User — JSON
+
+**Code:** [Random User — JSON](Data_Management_and_Storage_with_Python/Curs2/01_random_user.py)
+
+Deserialize JSON, navigate nested dictionaries and lists, format names according to gender.
+
+#### Exercise 02 — Random User — CSV
+
+**Code:** [Random User — CSV](Data_Management_and_Storage_with_Python/Curs2/02_random_user_csv.py)
+
+Parse CSV responses with csv.DictReader.
+
+#### Exercise 03 — Random User — XML
+
+**Code:** [Random User — XML](Data_Management_and_Storage_with_Python/Curs2/03_random_user_XML.py)
+
+Parse XML and extract nested elements with ElementTree.
+
+#### Exercise 04 — Image download
+
+**Code:** [Image download](Data_Management_and_Storage_with_Python/Curs2/04_download_image.py)
+
+Retrieve binary content and save JPEG files.
+
+#### Exercise 05 — Random User — YAML
+
+**Code:** [Random User — YAML](Data_Management_and_Storage_with_Python/Curs2/05_random_user_yaml.py)
+
+Deserialize YAML with PyYAML.
+
+#### Exercise 06 — Dad Joke — JSON
+
+**Code:** [Dad Joke — JSON](Data_Management_and_Storage_with_Python/Curs2/06_dad_joke_json.py)
+
+HTTP Accept headers and JSON content negotiation.
+
+#### Exercise 07 — Dad Joke — Search and image download
+
+**Code:** [Dad Joke — Search and image download](Data_Management_and_Storage_with_Python/Curs2/07_dad_joke_search.py)
+
+Keyword searches, query parameters, joke ID extraction and PNG downloads.
 
 ### Practical API Integration
 
@@ -249,6 +400,10 @@ API exercises require an internet connection and working external endpoints. Run
 **Skills practiced:** HTTP GET, status codes, headers, query parameters, serialization, deserialization, structured data extraction, dictionary transformations, multi-source data integration and text/binary file handling.
 
 **Why it matters:** These exercises establish a practical foundation for data ingestion, system integrations, IT Operations automation, DevOps workflows and future AI data-processing applications.
+
+### Homework and Final Project
+
+Not yet documented in the repository. This module is in progress.
 
 ---
 
