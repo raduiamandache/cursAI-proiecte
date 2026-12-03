@@ -282,7 +282,7 @@ Some exercises prompt for keyboard input. For the OOP final project, enter its o
 - **Python fundamentals:** Four incremental homework assignments and Customer & Purchase Analytics.
 - **OOP and data structures:** Four assignments and the multi-module Advanced Online Sales System.
 - **November 2026:** Git/GitHub practical exercises with Lotto 6/49.
-- **26 November 2026:** Data Management and Storage with Python — Live Session 1, file handling and API fundamentals (course materials recovered).
+- **26 November 2026:** Data Management and Storage with Python — Live Session 1, file handling and API fundamentals.
 - **3 December 2026:** Data Management and Storage with Python — Live Session 2, REST API integration and structured data formats.
 
 This portfolio is updated as additional courses, exercises and projects are completed.
