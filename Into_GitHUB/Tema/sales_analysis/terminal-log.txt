@@ -1,0 +1,444 @@
+Introduction to Git and GitHub | 01/17
+Initialize repository
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git init -b main
+Initialized empty Git repository in /mnt/data/sales_analysis/.git/
+
+$ git config --local user.name Course\ Assignment
+
+$ git config --local user.email course-assignment@example.invalid
+
+$ git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+--- End of step 01 ---
+
+
+Introduction to Git and GitHub | 02/17
+Initial script and staging
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+$ cat > sales_data.py <<PYCODE
+# sales_data.py
+sales_data = [230, 200, 310, 290, 400, 150, 180]
+
+print(f"Sales data for the week: {sales_data}")
+PYCODE
+
+$ git status --short
+?? sales_data.py
+
+$ git add sales_data.py
+
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   sales_data.py
+
+
+--- End of step 02 ---
+
+
+Introduction to Git and GitHub | 03/17
+Initial commit
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git commit -m Added\ initial\ sales\ data\ script.
+[main (root-commit) fecd143] Added initial sales data script.
+ 1 file changed, 4 insertions(+)
+ create mode 100644 sales_data.py
+
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+--- End of step 03 ---
+
+
+Introduction to Git and GitHub | 04/17
+Create feature branch
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git switch -c analyze-sales
+Switched to a new branch 'analyze-sales'
+
+$ git branch
+* analyze-sales
+  main
+
+--- End of step 04 ---
+
+
+Introduction to Git and GitHub | 05/17
+Implement and test sales functions
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+$ cat > sales_data.py <<PYCODE
+# sales_data.py
+# Functions for weekly sales analysis.
+sales_data = [230, 200, 310, 290, 400, 150, 180]
+
+print(f"Sales data for the week: {sales_data}")
+
+
+def total_sales(data):
+    return sum(data)
+
+
+def average_sales(data):
+    return sum(data) / len(data)
+
+
+print(f"Total sales: {total_sales(sales_data)}")
+print(f"Average sales: {average_sales(sales_data):.2f}")
+PYCODE
+
+$ python3 sales_data.py
+Sales data for the week: [230, 200, 310, 290, 400, 150, 180]
+Total sales: 1760
+Average sales: 251.43
+
+--- End of step 05 ---
+
+
+Introduction to Git and GitHub | 06/17
+Commit sales functions
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git add sales_data.py
+
+$ git commit -m Implemented\ total\ and\ average\ sales\ functions.
+[analyze-sales ae6c5d2] Implemented total and average sales functions.
+ 1 file changed, 13 insertions(+)
+
+$ git status
+On branch analyze-sales
+nothing to commit, working tree clean
+
+--- End of step 06 ---
+
+
+Introduction to Git and GitHub | 07/17
+Modify main independently
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git switch main
+Switched to branch 'main'
+$ cat > sales_data.py <<PYCODE
+# sales_data.py
+# Weekly sales data: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+sales_data = [230, 200, 310, 290, 400, 150, 180]
+
+print(f"Sales data for the week: {sales_data}")
+PYCODE
+
+$ git add sales_data.py
+
+$ git commit -m Added\ a\ comment\ explaining\ the\ weekly\ sales\ data\ structure.
+[main 936d69b] Added a comment explaining the weekly sales data structure.
+ 1 file changed, 1 insertion(+)
+
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+--- End of step 07 ---
+
+
+Introduction to Git and GitHub | 08/17
+Merge and observe conflict
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git merge analyze-sales
+Auto-merging sales_data.py
+CONFLICT (content): Merge conflict in sales_data.py
+Automatic merge failed; fix conflicts and then commit the result.
+Merge exit status: 1 (expected: 1)
+
+$ git status
+On branch main
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   sales_data.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+--- End of step 08 ---
+
+
+Introduction to Git and GitHub | 09/17
+Inspect actual conflict markers
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ cat -n sales_data.py
+     1	# sales_data.py
+     2	<<<<<<< HEAD
+     3	# Weekly sales data: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+     4	=======
+     5	# Functions for weekly sales analysis.
+     6	>>>>>>> analyze-sales
+     7	sales_data = [230, 200, 310, 290, 400, 150, 180]
+     8	
+     9	print(f"Sales data for the week: {sales_data}")
+    10	
+    11	
+    12	def total_sales(data):
+    13	    return sum(data)
+    14	
+    15	
+    16	def average_sales(data):
+    17	    return sum(data) / len(data)
+    18	
+    19	
+    20	print(f"Total sales: {total_sales(sales_data)}")
+    21	print(f"Average sales: {average_sales(sales_data):.2f}")
+
+$ git diff --name-only --diff-filter=U
+sales_data.py
+
+--- End of step 09 ---
+
+
+Introduction to Git and GitHub | 10/17
+Resolve conflict and test
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+$ cat > sales_data.py <<PYCODE
+# sales_data.py
+# Weekly sales data: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+sales_data = [230, 200, 310, 290, 400, 150, 180]
+
+print(f"Sales data for the week: {sales_data}")
+
+
+# Functions for weekly sales analysis.
+def total_sales(data):
+    return sum(data)
+
+
+def average_sales(data):
+    return sum(data) / len(data)
+
+
+print(f"Total sales: {total_sales(sales_data)}")
+print(f"Average sales: {average_sales(sales_data):.2f}")
+PYCODE
+
+$ python3 sales_data.py
+Sales data for the week: [230, 200, 310, 290, 400, 150, 180]
+Total sales: 1760
+Average sales: 251.43
+
+$ git add sales_data.py
+
+$ git status
+On branch main
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+	modified:   sales_data.py
+
+
+--- End of step 10 ---
+
+
+Introduction to Git and GitHub | 11/17
+Commit resolved merge
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git commit -m Resolved\ conflicts\ and\ merged\ analyze-sales\ into\ main.
+[main 94f6004] Resolved conflicts and merged analyze-sales into main.
+
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+--- End of step 11 ---
+
+
+Introduction to Git and GitHub | 12/17
+Inspect commit history
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git log --oneline
+94f6004 Resolved conflicts and merged analyze-sales into main.
+936d69b Added a comment explaining the weekly sales data structure.
+ae6c5d2 Implemented total and average sales functions.
+fecd143 Added initial sales data script.
+
+$ git log --oneline --graph --all --decorate
+*   94f6004 (HEAD -> main) Resolved conflicts and merged analyze-sales into main.
+|\  
+| * ae6c5d2 (analyze-sales) Implemented total and average sales functions.
+* | 936d69b Added a comment explaining the weekly sales data structure.
+|/  
+* fecd143 Added initial sales data script.
+
+--- End of step 12 ---
+
+
+Introduction to Git and GitHub | 13/17
+Inspect merge differences against first parent
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git diff HEAD\^1 HEAD -- sales_data.py
+diff --git a/sales_data.py b/sales_data.py
+index 96d1125..8d9089a 100644
+--- a/sales_data.py
++++ b/sales_data.py
+@@ -3,3 +3,16 @@
+ sales_data = [230, 200, 310, 290, 400, 150, 180]
+ 
+ print(f"Sales data for the week: {sales_data}")
++
++
++# Functions for weekly sales analysis.
++def total_sales(data):
++    return sum(data)
++
++
++def average_sales(data):
++    return sum(data) / len(data)
++
++
++print(f"Total sales: {total_sales(sales_data)}")
++print(f"Average sales: {average_sales(sales_data):.2f}")
+
+--- End of step 13 ---
+
+
+Introduction to Git and GitHub | 14/17
+Create data-cleaning branch
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git switch -c data-cleaning
+Switched to a new branch 'data-cleaning'
+
+$ git branch
+  analyze-sales
+* data-cleaning
+  main
+
+--- End of step 14 ---
+
+
+Introduction to Git and GitHub | 15/17
+Test temporary filtering function
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+$ cat >> sales_data.py <<PYCODE
+
+
+def clean_sales(data):
+    return [sale for sale in data if sale >= 200]
+
+
+print(f"Cleaned sales data: {clean_sales(sales_data)}")
+PYCODE
+
+$ python3 sales_data.py
+Sales data for the week: [230, 200, 310, 290, 400, 150, 180]
+Total sales: 1760
+Average sales: 251.43
+Cleaned sales data: [230, 200, 310, 290, 400]
+
+$ git diff -- sales_data.py
+diff --git a/sales_data.py b/sales_data.py
+index 8d9089a..85b519e 100644
+--- a/sales_data.py
++++ b/sales_data.py
+@@ -16,3 +16,10 @@ def average_sales(data):
+ 
+ print(f"Total sales: {total_sales(sales_data)}")
+ print(f"Average sales: {average_sales(sales_data):.2f}")
++
++
++def clean_sales(data):
++    return [sale for sale in data if sale >= 200]
++
++
++print(f"Cleaned sales data: {clean_sales(sales_data)}")
+
+--- End of step 15 ---
+
+
+Introduction to Git and GitHub | 16/17
+Discard uncommitted filtering function
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git status --short
+ M sales_data.py
+
+$ git restore sales_data.py
+
+$ git status
+On branch data-cleaning
+nothing to commit, working tree clean
+
+$ python3 sales_data.py
+Sales data for the week: [230, 200, 310, 290, 400, 150, 180]
+Total sales: 1760
+Average sales: 251.43
+
+$ git diff --exit-code HEAD -- sales_data.py
+
+--- End of step 16 ---
+
+
+Introduction to Git and GitHub | 17/17
+Verify final branches and repository
+Execution environment: Linux terminal | generated assignment demonstration
+Project: sales_analysis
+
+$ git switch main
+Switched to branch 'main'
+
+$ git log --oneline --graph --all --decorate
+*   94f6004 (HEAD -> main, data-cleaning) Resolved conflicts and merged analyze-sales into main.
+|\  
+| * ae6c5d2 (analyze-sales) Implemented total and average sales functions.
+* | 936d69b Added a comment explaining the weekly sales data structure.
+|/  
+* fecd143 Added initial sales data script.
+
+$ git branch
+  analyze-sales
+  data-cleaning
+* main
+
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+$ python3 sales_data.py
+Sales data for the week: [230, 200, 310, 290, 400, 150, 180]
+Total sales: 1760
+Average sales: 251.43
+
+--- End of step 17 ---
