@@ -1,6 +1,6 @@
 # Python & AI Engineering | Learning Portfolio
 
-**Python fundamentals · Data structures · Object-oriented programming · Git & GitHub · REST APIs · Data management**
+**Python fundamentals · Data structures · Object-oriented programming · Git & GitHub · REST APIs · Data management · HTML**
 
 This repository documents my hands-on progression in Python programming, from command-line assignments to modular applications with business rules, error handling, automated tests and external API integrations.
 
@@ -15,7 +15,7 @@ I bring an **IT Operations & Digital Channels Support** background to these proj
 | [Introduction to Python Programming](Introduction_to_Python_Programming/) | 7 live sessions · 4 assignments | [Customer & Purchase Analytics](Introduction_to_Python_Programming/Teme/Tema%20finala.py) |
 | [Object-Oriented Python and Core Data Structures](Oriented_Python_and_Core_data_structure/) | 4 live sessions · 4 assignments | [Advanced Online Sales System](Oriented_Python_and_Core_data_structure/Teme/temafinala/) |
 | [Git & GitHub](Into_GitHUB/Lotto/) | 1 course · practical exercise | [Lotto 6/49](Into_GitHUB/Lotto/01.exercitiuLotto.py) |
-| [Data Management and Storage with Python](Data_Management_and_Storage_with_Python/) | 3 live sessions · 20 learning items | In progress |
+| [Data Management and Storage with Python](Data_Management_and_Storage_with_Python/) | 4 live sessions · 24 learning items | In progress |
 
 ## Contents
 
@@ -266,7 +266,7 @@ python3 Into_GitHUB/Lotto/01.exercitiuLotto.py
 
 **Course folder:** [Browse coursework](Data_Management_and_Storage_with_Python/)
 
-**Status:** In progress — Live Sessions 1, 2 and 3 covered.
+**Status:** In progress — Live Sessions 1, 2, 3 and 4 covered.
 
 This module extends Python fundamentals into structured data processing, file management, REST API integration and practical automation.
 
@@ -404,9 +404,47 @@ Requests 12 past hourly temperatures, the current hourly value and 12 future hou
 
 **Skills:** time-series data, time-zone parameters, list indexing, range-based iteration and formatted output.
 
+### Course 4 (Live) — HTTP Requests, HTML and Image Processing
+
+**Session date:** 10 December 2026.
+
+Reviews command-line HTTP requests with `curl` and introduces HTML structure, lists, image embedding and the generation of local HTML documents from Python and public API responses.
+
+#### Exercise 01 — DiceBear Avatar API
+
+**Script:** `01_avatar.py` · **Outputs:** `avatar.svg`, `avatar.png`
+
+Requests the same personalized avatar using the DiceBear API with a fixed seed and saves the responses locally in SVG and PNG formats.
+
+**Skills:** HTTP GET, binary file I/O, context managers, URL parameters, vector and raster images.
+
+#### Exercise 02 — HTML Unordered List
+
+**File:** `02_unordered_list.html`
+
+Creates a static HTML document presenting three facts about Python using a heading and an unordered list.
+
+**Skills:** HTML document structure, headings, `ul` and `li` elements.
+
+#### Exercise 03 — HTML Ordered List and Brand Logos
+
+**Script:** `03_ordered_list_brands.py` · **Output:** `03_ordered_list_brands.html`
+
+Generates an HTML document containing an ordered list of Adidas, Nike and Puma, with descriptive paragraphs and image references to Logotypes.dev. The logo endpoints need to be verified locally before successful rendering can be confirmed.
+
+**Skills:** Python text-file generation, HTML `ol`, `li`, `p` and `img` elements, external image URLs.
+
+#### Exercise 04 — Cat Facts API
+
+**Script:** `04_cat_facts.py` · **Output:** `04_cat_facts.html`
+
+Retrieves three distinct cat facts from Cat Facts API, checks HTTP status, parses JSON and avoids duplicate facts within each run. Generates a local HTML document displaying the facts in `h1`, `h2` and `h3` headings. Running the script again refreshes the document with newly requested facts.
+
+**Skills:** HTTP requests, status validation, JSON parsing, loops, list membership, f-strings, UTF-8 file writing and dynamic HTML generation.
+
 ### Practical API Integration
 
-The Random User exercises demonstrate how equivalent user information can be processed using JSON, CSV, XML and YAML. The Dad Joke exercises introduce content negotiation, keyword-based searches and downloading images associated with API results. Live Session 3 extends these techniques to probabilistic name data, dynamic image downloads, public market prices and hourly weather data.
+The Random User exercises demonstrate how equivalent user information can be processed using JSON, CSV, XML and YAML. The Dad Joke exercises introduce content negotiation, keyword-based searches and downloading images associated with API results. Live Session 3 extends these techniques to probabilistic name data, dynamic image downloads, public market prices and hourly weather data. Live Session 4 connects API responses and binary assets with static and dynamically generated HTML documents.
 
 **Example output files:** [user.jpg](Data_Management_and_Storage_with_Python/Curs2/user.jpg) and [joke.png](Data_Management_and_Storage_with_Python/Curs2/joke.png).
 
@@ -421,8 +459,11 @@ The Random User exercises demonstrate how equivalent user information can be pro
 | Binary file I/O | Download and persistence of image files |
 | `datetime` | Timestamp-based filenames |
 | Time-series data | Hourly historical and forecast weather processing |
+| HTML5 | Static and dynamically generated documents |
+| SVG and PNG | Vector and raster image formats |
+| `curl` | Command-line HTTP requests |
 
-**External services:** [Random User API](https://randomuser.me/), [Dad Joke API](https://icanhazdadjoke.com/api), [HTTPBin](https://httpbin.org/), Country.io, [Nationalize](https://nationalize.io/), [Dog CEO](https://dog.ceo/dog-api/), [Binance Spot API](https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md) and [Open-Meteo](https://open-meteo.com/en/docs).
+**External services:** [Random User API](https://randomuser.me/), [Dad Joke API](https://icanhazdadjoke.com/api), [HTTPBin](https://httpbin.org/), Country.io, [Nationalize](https://nationalize.io/), [Dog CEO](https://dog.ceo/dog-api/), [Binance Spot API](https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md), [Open-Meteo](https://open-meteo.com/en/docs), [DiceBear](https://dicebear.com/), [Logotypes.dev](https://logotypes.dev/) and [Cat Facts API](https://catfact.ninja/).
 
 ```bash
 python3 -m pip install requests pyyaml
@@ -431,9 +472,9 @@ python3 01_random_user.py
 python3 07_dad_joke_search.py
 ```
 
-API exercises require an internet connection and working external endpoints. Run the first-session notebooks in a Jupyter-compatible environment with their companion files in the same directory. API response formats may change over time.
+API exercises require an internet connection and working external endpoints. Run the first-session notebooks in a Jupyter-compatible environment with their companion files in the same directory. API response formats may change over time. For Live Session 4, run the Python scripts from their exercise directory and open the generated HTML files in a browser.
 
-**Skills practiced:** HTTP GET, status codes, headers, query parameters, serialization, deserialization, structured data extraction, dictionary transformations, multi-source data integration, text/binary file handling and time-series processing.
+**Skills practiced:** HTTP GET, status codes, headers, query parameters, serialization, deserialization, structured data extraction, dictionary transformations, multi-source data integration, text/binary file handling, time-series processing and HTML generation.
 
 **Why it matters:** These exercises establish a practical foundation for data ingestion, system integrations, IT Operations automation, DevOps workflows and future AI data-processing applications.
 
@@ -445,7 +486,7 @@ Not yet documented in the repository. This module is in progress.
 
 ## Running projects locally
 
-**Requirements:** Python 3 and Git. Earlier exercises primarily use the standard library. The data management module additionally requires Requests and PyYAML; notebooks require a Jupyter-compatible environment.
+**Requirements:** Python 3 and Git. Earlier exercises primarily use the standard library. The data management module additionally requires Requests and PyYAML; notebooks require a Jupyter-compatible environment. A web browser is needed to inspect HTML output.
 
 ```bash
 git clone https://github.com/raduiamandache/cursAI-proiecte.git
@@ -464,16 +505,16 @@ Some exercises prompt for keyboard input. For the OOP final project, enter its o
 
 ## Development environment and topics
 
-**Tools:** Python 3, VS Code, Jupyter Notebook, Git, GitHub, macOS Terminal.
+**Tools:** Python 3, VS Code, Jupyter Notebook, Git, GitHub, macOS Terminal, curl and a web browser.
 
-**Topics:** data types, conditions, loops, string processing, functions, dictionaries, sets, modules, classes, inheritance, abstraction, encapsulation, polymorphism, exceptions, unittest, HTTP APIs, JSON, CSV, XML, YAML, file persistence, timestamp-based filenames and time-series data.
+**Topics:** data types, conditions, loops, string processing, functions, dictionaries, sets, modules, classes, inheritance, abstraction, encapsulation, polymorphism, exceptions, unittest, HTTP APIs, JSON, CSV, XML, YAML, file persistence, timestamp-based filenames, time-series data, HTML5 and dynamic HTML generation.
 
 ## Learning timeline
 
 - **Python fundamentals:** Four incremental homework assignments and Customer & Purchase Analytics.
 - **OOP and data structures:** Four assignments and the multi-module Advanced Online Sales System.
 - **Git and GitHub:** Practical version control exercises and Lotto 6/49.
-- **Data management and storage:** File handling, REST API integration, structured data processing, binary file management and public market and weather data retrieval.
+- **Data management and storage:** File handling, REST API integration, structured data processing, binary file management, public market and weather data retrieval, and dynamic HTML generation.
 
 This portfolio is updated as additional courses, exercises and projects are completed.
 
